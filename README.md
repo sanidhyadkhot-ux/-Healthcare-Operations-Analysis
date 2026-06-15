@@ -65,24 +65,6 @@ healthcare_operations_analysis/
     └── project_walkthrough.md
 ```
 
-## Dataset Setup
-
-1. Download the HDHI Hospital Admissions dataset from Kaggle.
-2. Place the downloaded CSV file inside:
-
-```text
-data/raw/
-```
-
-3. Rename the file to:
-
-```text
-hospital_admissions.csv
-```
-
-4. Run the SQL scripts in order using PostgreSQL, SQLite, DuckDB, or your preferred SQL engine.
-
-A small sample dataset is included in `data/sample/sample_hospital_admissions.csv` so the project can be reviewed without downloading the full Kaggle dataset.
 
 ## Key KPIs
 
