@@ -11,7 +11,7 @@ This project analyses hospital admission performance using a real-world healthca
 The project is designed as an interview-ready SQL case study covering data cleaning, duplicate handling, mortality analysis, admission ranking, length-of-stay KPIs, age-group segmentation, and time-based discharge analysis.
 
 > Dataset source: HDHI Hospital Admissions Dataset — Kaggle  
-> Original project brief source: DatabySumit, “5 SQL Projects to Ace Any Data Interview”
+
 
 ## Business Problem
 
