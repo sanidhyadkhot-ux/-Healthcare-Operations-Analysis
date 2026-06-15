@@ -1,4 +1,4 @@
-# Healthcare Operations Analysis — SQL Portfolio Project
+# Healthcare Operations Analysis — SQL Project
 
 ![Dashboard Preview](assets/streamlit_dashboard_screenshot.png)
 
